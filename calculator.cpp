@@ -22,7 +22,7 @@ break;
 case '%': cout<<(a%b)<<endl;
 break;
 
-default: cout<<"please enter a valid operation"<<endl;
+default: cout<<"please enter a valid operation="<<endl;
     }
         return 0;
     
