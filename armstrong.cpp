@@ -2,7 +2,7 @@
 using namespace std;
 int main(){
     int n;
-    cout<<"enter number=";
+    cout<<"enter number";
     cin>>n;
     int number=n;
     int sum=0;
