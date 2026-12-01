@@ -4,7 +4,7 @@ int main(){
     int a,b;
     cout<<"enter value of a="<<endl;
     cin>>a;
-    cout<<"enter value of b"<<endl;
+    cout<<"enter value of b="<<endl;
     cin>>b;
     char op;
     cout<<"Enter operation="<<endl;
