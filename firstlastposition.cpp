@@ -73,7 +73,7 @@ int main()
 
     pair<int, int> ans = firstAndLastPosition(arr, arr.size(), key);
 
-    cout << "First position of " << key << " is: " << ans.first << endl;
+    cout << "First position of =" << key << " is: " << ans.first << endl;
     cout << "Last position of " << key << " is: " << ans.second << endl;
 
     return 0;
