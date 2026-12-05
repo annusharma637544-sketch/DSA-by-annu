@@ -71,7 +71,7 @@ int main()
 {
     int n;
 
-    cout << "Enter size of array: ";
+    cout << "Enter size of array= ";
     cin >> n;
 
     vector<int> arr(n);
