@@ -12,7 +12,7 @@ void bubblesort(int arr[],int n){
 }
 int main(){
     int n;
-    cout<<"enter n=";
+    cout<<"enter n";
     cin>>n;
     int arr[n];
     for(int i=0; i<n; i++){
