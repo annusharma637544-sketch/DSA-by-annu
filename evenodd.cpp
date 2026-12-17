@@ -15,7 +15,7 @@ bool isEven(int a) {
 int main() {
     
     int num;
-    cout<<"enter num=";
+    cout<<"enter num==";
     cin >> num;
 
     if(isEven(num)) {
