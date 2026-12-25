@@ -7,7 +7,7 @@ int main(){
     cout<<"enter value of b="<<endl;
     cin>>b;
     char op;
-    cout<<"Enter operation=="<<endl;
+    cout<<"Enter operation="<<endl;
     cin>>op;
 
     switch(op){
